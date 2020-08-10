@@ -7,7 +7,7 @@ Este repositório contém apenas notas de aulas, pesquisas. Estas notas não dev
 Tabela com cursos, estudos e livros realizado esse ano Boas iniciativas merecem aplausos :clap: 
 Ano | Curso | Professor | Aulas 
 :---: | ---: | :--- | :---: 
-08/2020 | Lean nception | Caroli | 18h 
+08/2020 | Lean inception | Caroli | 18h 
 08/2020| Métricas de Produto| De Luna | 9h
 06/2020 | Produto| PM3 | 40h
 02/2020 | Kanban/Scrum, Management 3.0 - WebMotors| Cauê| 40h
