@@ -21,7 +21,7 @@ Bela frase!
 
 **Ferramentas**
 
-* HotJar
+* [hotjar](https://gustavoguanabara.github.io) 
 * MetaBase
 * Adobe Analicts
 
