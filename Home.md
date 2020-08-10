@@ -4,16 +4,6 @@
 Este repositório contém apenas notas de aulas, pesquisas. Estas notas não devem ser utilizadas como livro-texto. Um bom desempenho na disciplina depende muito do estudo mais profundo dos livros e, principalmente, da prática trabalhando na área como Product Owner ou Product Manager.
 
 
-* Lean Inception
-* Produtos 
-* Métricas de produtos
-  * Quantidade
-  * Qualitativa
-  * Comparativa
-  * Competitiva
-* Mundo Ágil
-
-
 Tabela com cursos, estudos e livros realizado esse ano Boas iniciativas merecem aplausos :clap: 
 Ano | Curso | Professor | Aulas 
 :---: | ---: | :--- | :---: 
@@ -25,16 +15,17 @@ Ano | Curso | Professor | Aulas
 
 
 
-
-
 Como **Steve Jobs** disse uma vez: 
 > Decidir o que não fazer é tão  > importante quanto decidir  > o que fazer 
 Bela frase! 
 
 **Ferramentas**
-HotJar
-MetaBase
+
+* HotJar
+* MetaBase
+* Adobe Analicts
+
 
 
 **Links, posts e artigos diversos**
-[Diferença entre métrica e KPI](https://www.traycorp.com.br/conteudo/metricas-para-ecommerce/) 
+* [Diferença entre métrica e KPI](https://www.traycorp.com.br/conteudo/metricas-para-ecommerce/) 
