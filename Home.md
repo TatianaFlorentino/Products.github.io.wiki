@@ -14,7 +14,7 @@ Este repositório contém apenas notas de aulas, pesquisas. Estas notas não dev
 * Mundo Ágil
 
 
-Tabela com cursos, estudos e livros realizado esse ano
+Tabela com cursos, estudos e livros realizado esse ano Boas iniciativas merecem aplausos :clap: 
 Ano | Curso | Professor | Aulas 
 :---: | ---: | :--- | :---: 
 08/2020 | Lean nception | Caroli | 18h 
@@ -22,14 +22,19 @@ Ano | Curso | Professor | Aulas
 06/2020 | Produto| PM3 | 40h
 02/2020 | Kanban/Scrum, Management 3.0 - WebMotors| Cauê| 40h
 
-[Diferença entre métrica e KPI](https://www.traycorp.com.br/conteudo/metricas-para-ecommerce/) 
 
-Boas iniciativas merecem aplausos :clap: 
-Fatos importantes merecem atenção :eyes:
-Momentos difíceis requerem força :muscle: 
-Mensagens bem escritas merecem um like :+1: 
+
+
+
 
 Como **Steve Jobs** disse uma vez: 
 > Decidir o que não fazer é tão  > importante quanto decidir  > o que fazer 
 Bela frase! 
 
+**Ferramentas**
+HotJar
+MetaBase
+
+
+**Links, posts e artigos diversos**
+[Diferença entre métrica e KPI](https://www.traycorp.com.br/conteudo/metricas-para-ecommerce/) 
