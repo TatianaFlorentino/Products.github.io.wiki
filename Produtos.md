@@ -14,18 +14,15 @@ Ano | Curso | Professor | Aulas
 
 
 
+**Links de Ferramentas**
 
-Como **Steve Jobs** disse uma vez: 
-> Decidir o que não fazer é tão  > importante quanto decidir  > o que fazer 
-Bela frase! 
-
-**Ferramentas**
-
-* [hotjar](https://gustavoguanabara.github.io) 
-* MetaBase
-* Adobe Analicts
-
+* [Hotjar](https://rockcontent.com/br/blog/hotjar/) 
+* [Metabase](https://github.com/metabase/metabase/) 
 
 
 **Links, posts e artigos diversos**
 * [Diferença entre métrica e KPI](https://www.traycorp.com.br/conteudo/metricas-para-ecommerce/) 
+
+Como **Steve Jobs** disse uma vez: 
+> Decidir o que não fazer é tão  > importante quanto decidir  > o que fazer 
+Bela frase! 
