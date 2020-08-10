@@ -1,7 +1,7 @@
 **Welcome to the Products.github.io wiki!** 
 
 **Atenção**
-Este repositório contém apenas notas de aulas, pesquisas. Estas notas não devem ser utilizadas como livro-texto. Um bom desempenho na disciplina depende muito do estudo mais profundo dos livros e, principalmente, da prática trabalhando na área como Product Owner ou Product Manager.
+Este repositório contém apenas notas de aulas, pesquisas. Estas notas não devem ser utilizadas como livro-texto. Um bom desempenho na disciplina de produtos depende muito do estudo mais profundo dos livros e, principalmente, da prática trabalhando na área como Product Owner ou Product Manager.
 
 
 Tabela com cursos, estudos e livros realizado esse ano Boas iniciativas merecem aplausos :clap: 
