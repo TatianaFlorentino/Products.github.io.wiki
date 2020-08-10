@@ -10,5 +10,8 @@ Welcome to the Products.github.io wiki!
   * Qualitativa
   * Comparativa
 
+http://github.com - automatic!
+[GitHub](http://github.com)
 
+![CursoemVideo](https://cursoemvideo.com/logo.png) 
 
